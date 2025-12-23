@@ -1,0 +1,8 @@
+<!-- All this id in your emailjs accont -->
+
+
+
+
+VITE_SERVICE_ID = service id
+VITE_TEMPLATE_ID = your templat id
+VITE_PUBLIC_KEY = your public key
